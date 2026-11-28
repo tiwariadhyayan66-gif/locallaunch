@@ -6,7 +6,6 @@ services:
     region: singapore
     dockerfilePath: ./Dockerfile.demo
     healthCheckPath: /api/health
-    startCommand: /bin/sh -c "pnpm db:migrate && exec node dist/index.js"
     envVars:
       - key: PORT
         value: "10000"

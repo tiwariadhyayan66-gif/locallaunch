@@ -11,4 +11,4 @@ RUN pnpm build
 ENV NODE_ENV=production
 ENV PORT=10000
 EXPOSE 10000
-CMD ["node", "dist/index.js"]
+CMD ["/bin/sh", "-c", "pnpm db:migrate && exec node dist/index.js"]
