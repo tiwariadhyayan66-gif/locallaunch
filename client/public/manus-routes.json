@@ -1,0 +1,56 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "LocalLaunch — Storefronts & Automations for Cafés"
+    },
+    {
+      "path": "/login",
+      "title": "Owner sign in"
+    },
+    {
+      "path": "/s/:slug",
+      "title": "Café storefront"
+    },
+    {
+      "path": "/app",
+      "title": "Overview"
+    },
+    {
+      "path": "/app/setup",
+      "title": "Business setup"
+    },
+    {
+      "path": "/app/storefront",
+      "title": "Storefront studio"
+    },
+    {
+      "path": "/app/promo",
+      "title": "Promo video"
+    },
+    {
+      "path": "/app/leads",
+      "title": "Leads"
+    },
+    {
+      "path": "/app/automations",
+      "title": "Automations"
+    },
+    {
+      "path": "/app/automations/:id",
+      "title": "Workflow"
+    },
+    {
+      "path": "/app/guide",
+      "title": "Demo guide"
+    },
+    {
+      "path": "/app/admin",
+      "title": "Platform admin"
+    },
+    {
+      "path": "/404",
+      "title": "Not found"
+    }
+  ]
+}

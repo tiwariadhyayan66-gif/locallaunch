@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: locallaunch-demo
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile.demo
+    healthCheckPath: /api/health
+    startCommand: /bin/sh -c "pnpm db:migrate && exec node dist/index.js"
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: MANUS_PROJECT_ID
+        value: locallaunch-demo
+      - key: MANUS_JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false

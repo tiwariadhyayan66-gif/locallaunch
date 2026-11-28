@@ -1,0 +1,2 @@
+ALTER TABLE `businesses` MODIFY COLUMN `type` enum('cafe','bakery','restaurant','gym','coaching','salon') NOT NULL DEFAULT 'cafe';--> statement-breakpoint
+ALTER TABLE `promo_videos` ADD `audioTrack` varchar(20) DEFAULT 'warm' NOT NULL;
